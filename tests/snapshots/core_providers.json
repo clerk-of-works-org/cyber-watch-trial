@@ -1,0 +1,113 @@
+[
+ {
+  "topic": "t",
+  "title": "Google Cloud: Multiple GCP products are experiencing service issues",
+  "message": "We are investigating elevated error rates with IAM affecting multiple products globally.\n\nSource: Google Cloud status",
+  "priority": 5,
+  "tags": [
+   "rotating_light",
+   "cloud"
+  ],
+  "click": "https://example.org/e3",
+  "actions": [
+   {
+    "action": "view",
+    "label": "Open story",
+    "url": "https://example.org/e3"
+   }
+  ]
+ },
+ {
+  "topic": "t",
+  "title": "Cloudflare global network experiencing issues",
+  "message": "We are investigating widespread elevated 5xx errors across the global network.\n\nSource: Cloudflare status",
+  "priority": 5,
+  "tags": [
+   "rotating_light",
+   "cloud"
+  ],
+  "click": "https://example.org/e4",
+  "actions": [
+   {
+    "action": "view",
+    "label": "Open story",
+    "url": "https://example.org/e4"
+   }
+  ]
+ },
+ {
+  "topic": "t",
+  "title": "CrowdStrike update crashes Windows machines worldwide with blue screen",
+  "message": "Source: AP News",
+  "priority": 4,
+  "tags": [
+   "rotating_light",
+   "cloud"
+  ],
+  "click": "https://news.google.com/g6",
+  "actions": [
+   {
+    "action": "view",
+    "label": "Open story",
+    "url": "https://news.google.com/g6"
+   }
+  ]
+ },
+ {
+  "topic": "t",
+  "title": "AWS outage takes down Snapchat, Fortnite and Ring doorbells",
+  "message": "Sources: CNN, AWS status",
+  "priority": 4,
+  "tags": [
+   "rotating_light",
+   "cloud"
+  ],
+  "click": "https://news.google.com/g5",
+  "actions": [
+   {
+    "action": "view",
+    "label": "Open story",
+    "url": "https://news.google.com/g5"
+   }
+  ]
+ },
+ {
+  "topic": "t",
+  "title": "Azure Front Door - Connectivity issues",
+  "message": "Starting at 15:45 UTC customers may experience timeouts accessing Azure Front Door and Entra ID.\n\nSource: Azure status",
+  "priority": 4,
+  "tags": [
+   "rotating_light",
+   "cloud"
+  ],
+  "click": "https://example.org/e2",
+  "actions": [
+   {
+    "action": "view",
+    "label": "Open story",
+    "url": "https://example.org/e2"
+   }
+  ]
+ },
+ {
+  "topic": "t",
+  "title": "Morning digest: 2 items",
+  "message": "OUTAGES\n1. Microsoft explains 11-hour Azure outage was caused by a configuration change\n   The Register\n2. Azure post-incident review: Azure Front Door - Connectivity issues\n   Azure status\n\n4 runs · 12 items checked · 5 urgent alerts · all sources OK",
+  "priority": 3,
+  "tags": [
+   "newspaper"
+  ],
+  "actions": [
+   {
+    "action": "view",
+    "label": "Open 1",
+    "url": "https://news.google.com/g12"
+   },
+   {
+    "action": "view",
+    "label": "Open 2",
+    "url": "https://example.org/e11"
+   }
+  ]
+ }
+]

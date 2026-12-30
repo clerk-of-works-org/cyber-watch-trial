@@ -1,0 +1,26 @@
+{"rule": "change-size", "severity": "block", "path": "", "id": "46e7245e43", "ref": "bc18e677a7", "line": 0, "layer": "commit", "time": 1798626530.079686, "task": ""}
+{"rule": "dependency-unpinned", "severity": "warn", "path": "pyproject.toml", "id": "f6252d05a8", "line": 2, "layer": "commit", "time": 1798626530.079686, "task": ""}
+{"rule": "many-parameters", "severity": "warn", "path": "src/cyber_watch/app.py", "id": "b71e2c8365", "line": 39, "layer": "commit", "time": 1798626530.079686, "task": ""}
+{"rule": "complexity", "severity": "warn", "path": "src/cyber_watch/classify.py", "id": "c1fff7548b", "line": 84, "layer": "commit", "time": 1798626530.079686, "task": ""}
+{"rule": "long-function", "severity": "warn", "path": "src/cyber_watch/classify.py", "id": "496290482b", "line": 84, "layer": "commit", "time": 1798626530.079686, "task": ""}
+{"rule": "complexity", "severity": "warn", "path": "src/cyber_watch/collect.py", "id": "6a26011f60", "line": 56, "layer": "commit", "time": 1798626530.079686, "task": ""}
+{"rule": "many-parameters", "severity": "warn", "path": "src/cyber_watch/http.py", "id": "e235a753a4", "line": 22, "layer": "commit", "time": 1798626530.079686, "task": ""}
+{"rule": "many-parameters", "severity": "warn", "path": "src/cyber_watch/http.py", "id": "95d6799158", "line": 39, "layer": "commit", "time": 1798626530.079686, "task": ""}
+{"rule": "complexity", "severity": "warn", "path": "src/cyber_watch/rules.py", "id": "ebafd0abab", "line": 361, "layer": "commit", "time": 1798626530.079686, "task": ""}
+{"rule": "complexity", "severity": "warn", "path": "src/cyber_watch/sources/__init__.py", "id": "37e7f4efc3", "line": 23, "layer": "commit", "time": 1798626530.079686, "task": ""}
+{"rule": "many-parameters", "severity": "warn", "path": "src/cyber_watch/store.py", "id": "0068fdddc5", "line": 203, "layer": "commit", "time": 1798626530.079686, "task": ""}
+{"rule": "many-parameters", "severity": "warn", "path": "src/cyber_watch/store.py", "id": "b0583a8aa4", "line": 216, "layer": "commit", "time": 1798626530.079686, "task": ""}
+{"rule": "complexity", "severity": "warn", "path": "src/cyber_watch/stories.py", "id": "c6bbe9d1a6", "line": 88, "layer": "commit", "time": 1798626530.079686, "task": ""}
+{"rule": "change-size", "severity": "block", "path": "", "id": "745ba264f2", "ref": "c67dd864ab", "line": 0, "layer": "commit", "time": 1798626537.8914206, "task": ""}
+{"rule": "dependency-unpinned", "severity": "warn", "path": "pyproject.toml", "id": "f6252d05a8", "line": 2, "layer": "commit", "time": 1798626537.8914206, "task": ""}
+{"rule": "many-parameters", "severity": "warn", "path": "src/cyber_watch/app.py", "id": "b71e2c8365", "line": 39, "layer": "commit", "time": 1798626537.8914206, "task": ""}
+{"rule": "complexity", "severity": "warn", "path": "src/cyber_watch/classify.py", "id": "c1fff7548b", "line": 84, "layer": "commit", "time": 1798626537.8914206, "task": ""}
+{"rule": "long-function", "severity": "warn", "path": "src/cyber_watch/classify.py", "id": "496290482b", "line": 84, "layer": "commit", "time": 1798626537.8914206, "task": ""}
+{"rule": "complexity", "severity": "warn", "path": "src/cyber_watch/collect.py", "id": "6a26011f60", "line": 56, "layer": "commit", "time": 1798626537.8914206, "task": ""}
+{"rule": "many-parameters", "severity": "warn", "path": "src/cyber_watch/http.py", "id": "e235a753a4", "line": 22, "layer": "commit", "time": 1798626537.8914206, "task": ""}
+{"rule": "many-parameters", "severity": "warn", "path": "src/cyber_watch/http.py", "id": "95d6799158", "line": 39, "layer": "commit", "time": 1798626537.8914206, "task": ""}
+{"rule": "complexity", "severity": "warn", "path": "src/cyber_watch/rules.py", "id": "ebafd0abab", "line": 361, "layer": "commit", "time": 1798626537.8914206, "task": ""}
+{"rule": "complexity", "severity": "warn", "path": "src/cyber_watch/sources/__init__.py", "id": "37e7f4efc3", "line": 23, "layer": "commit", "time": 1798626537.8914206, "task": ""}
+{"rule": "many-parameters", "severity": "warn", "path": "src/cyber_watch/store.py", "id": "0068fdddc5", "line": 203, "layer": "commit", "time": 1798626537.8914206, "task": ""}
+{"rule": "many-parameters", "severity": "warn", "path": "src/cyber_watch/store.py", "id": "b0583a8aa4", "line": 216, "layer": "commit", "time": 1798626537.8914206, "task": ""}
+{"rule": "complexity", "severity": "warn", "path": "src/cyber_watch/stories.py", "id": "c6bbe9d1a6", "line": 88, "layer": "commit", "time": 1798626537.8914206, "task": ""}

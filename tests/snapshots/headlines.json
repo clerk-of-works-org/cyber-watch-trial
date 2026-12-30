@@ -1,0 +1,83 @@
+[
+ {
+  "topic": "t",
+  "title": "Hospital declares critical incident after IT outage",
+  "message": "Source: Manchester Evening News",
+  "priority": 5,
+  "tags": [
+   "rotating_light",
+   "classical_building"
+  ],
+  "click": "https://news.google.com/g18",
+  "actions": [
+   {
+    "action": "view",
+    "label": "Open story",
+    "url": "https://news.google.com/g18"
+   }
+  ]
+ },
+ {
+  "topic": "t",
+  "title": "The DWP service STILL offline after November cyber attack with no return date",
+  "message": "Source: Birmingham Live",
+  "priority": 5,
+  "tags": [
+   "rotating_light",
+   "classical_building"
+  ],
+  "click": "https://news.google.com/g8",
+  "actions": [
+   {
+    "action": "view",
+    "label": "Open story",
+    "url": "https://news.google.com/g8"
+   }
+  ]
+ },
+ {
+  "topic": "t",
+  "title": "Microsoft 365 outage: Outlook and Teams down for thousands in UK",
+  "message": "Source: The Independent",
+  "priority": 4,
+  "tags": [
+   "rotating_light",
+   "cloud",
+   "watchlist"
+  ],
+  "click": "https://news.google.com/g19",
+  "actions": [
+   {
+    "action": "view",
+    "label": "Open story",
+    "url": "https://news.google.com/g19"
+   }
+  ]
+ },
+ {
+  "topic": "t",
+  "title": "Morning digest: 4 items",
+  "message": "UK PUBLIC SECTOR: OTHER NEWS\n1. West Midlands Police target Akira ransomware gang behind £296m scam\n   Birmingham Live\n2. What has been hit by a cyber attack? From Welsh police to major UK airports\n   Sky News\n3. Full cost of University of Nottingham cyber attack investigation revealed\n   Nottingham Post\n4. Police and crime agency deal blow to ransomware network that targeted UK businesses\n   Police Oracle\n\n2 runs · 11 items checked · 3 urgent alerts · all sources OK\nThis week: 2 runs (about 336 expected) · 3 urgent alerts",
+  "priority": 3,
+  "tags": [
+   "newspaper"
+  ],
+  "actions": [
+   {
+    "action": "view",
+    "label": "Open 1",
+    "url": "https://news.google.com/g9"
+   },
+   {
+    "action": "view",
+    "label": "Open 2",
+    "url": "https://news.google.com/g1"
+   },
+   {
+    "action": "view",
+    "label": "Open 3",
+    "url": "https://news.google.com/g2"
+   }
+  ]
+ }
+]

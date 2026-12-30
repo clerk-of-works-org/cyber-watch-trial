@@ -1,0 +1,81 @@
+[build-system]
+requires = ["setuptools>=69", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "cyber-watch"
+version = "4.0.0"
+description = "Phone alerts for UK public sector cyber incidents, outages and serious vulnerabilities."
+readme = "README.md"
+license = { file = "LICENSE" }
+requires-python = ">=3.11"
+authors = [{ name = "Ryan Thompson" }]
+classifiers = [
+    "License :: OSI Approved :: MIT License",
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3.11",
+    "Programming Language :: Python :: 3.12",
+    "Programming Language :: Python :: 3.13",
+    "Topic :: Security",
+    "Topic :: System :: Monitoring",
+]
+dependencies = [
+    "feedparser>=6.0,<7",
+    "requests>=2.32,<3",
+]
+
+[project.optional-dependencies]
+dev = [
+    "mypy>=1.10",
+    "pytest>=8",
+    "ruff>=0.6",
+    "types-requests>=2.32",
+]
+
+[project.scripts]
+cyber-watch = "cyber_watch.__main__:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.ruff]
+line-length = 100
+target-version = "py311"
+src = ["src", "tests"]
+
+[tool.ruff.lint]
+select = [
+    "E", "W",   # pycodestyle
+    "F",        # pyflakes
+    "I",        # isort
+    "B",        # bugbear
+    "UP",       # pyupgrade
+    "SIM",      # simplify
+    "RUF",      # ruff-specific
+    "PL",       # pylint subset
+    "C4",       # comprehensions
+    "PT",       # pytest style
+]
+ignore = [
+    "PLR0911", "PLR0912", "PLR0913", "PLR0915",  # rule-based classifiers branch a lot by design
+    "PLR2004",                                   # thresholds are named in config; small literals are fine
+    "RUF001", "RUF002", "RUF003",                # en dashes and ellipses are intentional in UI text
+    "SIM905",                                    # word lists read better as split() blocks
+]
+
+[tool.ruff.lint.per-file-ignores]
+"tests/**" = ["PLR2004", "E501"]  # real headlines are quoted verbatim
+
+[tool.mypy]
+python_version = "3.11"
+strict = true
+warn_unreachable = true
+files = ["src"]
+
+[[tool.mypy.overrides]]
+module = ["feedparser", "feedparser.*"]
+ignore_missing_imports = true
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+addopts = "-ra --strict-markers"

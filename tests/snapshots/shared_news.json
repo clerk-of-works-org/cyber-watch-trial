@@ -1,0 +1,48 @@
+[
+ {
+  "topic": "t",
+  "title": "Morning digest: quiet night",
+  "message": "Nothing new worth flagging since yesterday's digest.\n\n0 runs · 0 items checked · 0 urgent alerts · all sources OK",
+  "priority": 2,
+  "tags": [
+   "newspaper"
+  ]
+ },
+ {
+  "topic": "t",
+  "title": "Microsoft 365 outage: Outlook and Teams down for thousands in UK",
+  "message": "Source: The Independent",
+  "priority": 4,
+  "tags": [
+   "rotating_light",
+   "cloud",
+   "watchlist"
+  ],
+  "click": "https://news.google.com/g5",
+  "actions": [
+   {
+    "action": "view",
+    "label": "Open story",
+    "url": "https://news.google.com/g5"
+   }
+  ]
+ },
+ {
+  "topic": "t",
+  "title": "Early warning: Azure: 3 people reporting problems in the last hour",
+  "message": "Unconfirmed. From Bluesky (3). Example: \"azure portal not working here in UK South\"\n\nSource: Social reports",
+  "priority": 4,
+  "tags": [
+   "warning",
+   "cloud"
+  ],
+  "click": "https://bsky.app/b9",
+  "actions": [
+   {
+    "action": "view",
+    "label": "Open story",
+    "url": "https://bsky.app/b9"
+   }
+  ]
+ }
+]
