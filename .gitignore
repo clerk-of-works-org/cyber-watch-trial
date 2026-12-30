@@ -16,3 +16,12 @@ venv/
 .pytest_cache/
 .coverage
 htmlcov/
+
+# clerk-of-works
+.clerk/local/
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+.venv
