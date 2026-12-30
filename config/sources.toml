@@ -1,0 +1,429 @@
+# Every source cyber watch checks. Each [[feeds]] entry has:
+#   name   shown in alerts as the source
+#   url    RSS or Atom feed
+#   kind   news | advisory | search | status
+# Optional:
+#   vendor            advisory feeds: vendor name, so watchlist terms match its advisories
+#   uk = true         everything from this source is UK
+#   public = true     everything from this source is UK public sector
+#   dep               status pages: provider key, used to group coverage of one outage
+#   provider_outages  searches: results are provider outages, so only live ones alert
+#   major_only        searches: only headlines describing a major failure alert; the rest go to the digest
+
+# ---------- Official advisories and UK public sector ----------
+
+[[feeds]]
+name = "NCSC"
+url = "https://www.ncsc.gov.uk/api/1/services/v1/all-rss-feed.xml"
+kind = "advisory"
+
+[[feeds]]
+name = "NHS England cyber alerts"
+url = "https://digital.nhs.uk/feed/cyber-alerts-feed.xml"
+kind = "advisory"
+public = true
+
+[[feeds]]
+name = "CISA advisories"
+url = "https://www.cisa.gov/cybersecurity-advisories/all.xml"
+kind = "advisory"
+vendor = "CISA"
+
+[[feeds]]
+name = "CERT-EU advisories"
+url = "https://cert.europa.eu/publications/security-advisories-rss"
+kind = "advisory"
+
+[[feeds]]
+name = "GOV.UK cyber news"
+url = "https://www.gov.uk/search/news-and-communications.atom?keywords=cyber"
+kind = "news"
+uk = true
+
+# ---------- Vendor advisories (often earlier than the news) ----------
+
+[[feeds]]
+name = "Cisco advisories"
+url = "https://sec.cloudapps.cisco.com/security/center/psirtrss20/CiscoSecurityAdvisory.xml"
+kind = "advisory"
+vendor = "Cisco"
+
+[[feeds]]
+name = "Cisco event responses"
+url = "https://sec.cloudapps.cisco.com/security/center/eventResponses_20.xml"
+kind = "advisory"
+vendor = "Cisco"
+
+[[feeds]]
+name = "Fortinet PSIRT"
+url = "https://www.fortiguard.com/rss/ir.xml"
+kind = "advisory"
+vendor = "Fortinet"
+
+[[feeds]]
+name = "Palo Alto advisories"
+url = "https://security.paloaltonetworks.com/rss.xml"
+kind = "advisory"
+vendor = "Palo Alto"
+
+[[feeds]]
+name = "Ivanti advisories"
+url = "https://www.ivanti.com/blog/topics/security-advisory/rss"
+kind = "advisory"
+vendor = "Ivanti"
+
+[[feeds]]
+name = "SonicWall PSIRT"
+url = "https://psirtapi.global.sonicwall.com/api/v1/feed/rss.xml"
+kind = "advisory"
+vendor = "SonicWall"
+
+# ---------- Security news ----------
+
+[[feeds]]
+name = "BleepingComputer"
+url = "https://www.bleepingcomputer.com/feed/"
+kind = "news"
+
+[[feeds]]
+name = "The Hacker News"
+url = "https://feeds.feedburner.com/TheHackersNews"
+kind = "news"
+
+[[feeds]]
+name = "Krebs"
+url = "https://krebsonsecurity.com/feed/"
+kind = "news"
+
+[[feeds]]
+name = "The Register"
+url = "https://www.theregister.com/security/headlines.atom"
+kind = "news"
+
+[[feeds]]
+name = "SecurityWeek"
+url = "https://feeds.feedburner.com/securityweek"
+kind = "news"
+
+[[feeds]]
+name = "The Record"
+url = "https://therecord.media/feed"
+kind = "news"
+
+[[feeds]]
+name = "Computer Weekly"
+url = "https://www.computerweekly.com/rss/IT-security.xml"
+kind = "news"
+
+[[feeds]]
+name = "Infosecurity Magazine"
+url = "https://www.infosecurity-magazine.com/rss/news/"
+kind = "news"
+
+[[feeds]]
+name = "BBC Technology"
+url = "https://feeds.bbci.co.uk/news/technology/rss.xml"
+kind = "news"
+
+[[feeds]]
+name = "UKAuthority"
+url = "https://www.ukauthority.com/rss/"
+kind = "news"
+
+# ---------- UK news searches (Google News, UK edition, last 24 hours) ----------
+# Results only count if the headline is about an incident, and only count as UK
+# if a UK outlet published them or they name a UK place.
+
+[[feeds]]
+name = "UK news: cyber attacks"
+url = "https://news.google.com/rss/search?q=%22cyber+attack%22+(council+OR+NHS+OR+school+OR+university+OR+police+OR+hospital+OR+%22local+authority%22)+when:1d&hl=en-GB&gl=GB&ceid=GB:en"
+kind = "search"
+
+[[feeds]]
+name = "UK news: IT outages"
+url = "https://news.google.com/rss/search?q=(%22IT+outage%22+OR+%22IT+failure%22+OR+%22systems+down%22+OR+%22IT+issues%22)+(council+OR+NHS+OR+hospital+OR+GP+OR+police+OR+999)+when:1d&hl=en-GB&gl=GB&ceid=GB:en"
+kind = "search"
+
+[[feeds]]
+name = "UK news: ransomware"
+url = "https://news.google.com/rss/search?q=ransomware+(UK+OR+Britain+OR+council+OR+NHS)+when:1d&hl=en-GB&gl=GB&ceid=GB:en"
+kind = "search"
+
+[[feeds]]
+name = "UK news: data breaches"
+url = "https://news.google.com/rss/search?q=%22data+breach%22+(council+OR+NHS+OR+police+OR+school+OR+university+OR+HMRC+OR+DWP)+when:1d&hl=en-GB&gl=GB&ceid=GB:en"
+kind = "search"
+
+[[feeds]]
+name = "UK news: critical services"
+url = "https://news.google.com/rss/search?q=(%22999%22+OR+%22NHS+111%22+OR+%22air+traffic+control%22+OR+NATS+OR+%22power+cut%22+OR+signalling+OR+%22card+payments%22+OR+%22payment+system%22)+(outage+OR+failure+OR+fault+OR+down+OR+glitch)+when:1d&hl=en-GB&gl=GB&ceid=GB:en"
+kind = "search"
+major_only = true
+
+[[feeds]]
+name = "UK news: provider outages"
+url = "https://news.google.com/rss/search?q=(outage+OR+%22down+for%22+OR+disruption)+(%22Microsoft+365%22+OR+Outlook+OR+Teams+OR+Azure+OR+AWS+OR+%22Google+Cloud%22+OR+Cloudflare+OR+CrowdStrike+OR+Okta+OR+Akamai+OR+Fastly+OR+Zscaler+OR+Gmail+OR+%22Google+Workspace%22)+when:1d&hl=en-GB&gl=GB&ceid=GB:en"
+kind = "search"
+provider_outages = true
+
+# ---------- Status pages ----------
+
+[[feeds]]
+name = "AWS status"
+url = "https://status.aws.amazon.com/rss/all.rss"
+kind = "status"
+dep = "aws"
+
+[[feeds]]
+name = "Azure status"
+url = "https://rssfeed.azure.status.microsoft/en-us/status/feed/"
+kind = "status"
+dep = "azure"
+
+[[feeds]]
+name = "Microsoft 365 status"
+url = "https://status.cloud.microsoft/api/feed/mac"
+kind = "status"
+dep = "m365"
+
+[[feeds]]
+name = "Google Cloud status"
+url = "https://status.cloud.google.com/en/feed.atom"
+kind = "status"
+dep = "gcp"
+
+[[feeds]]
+name = "Google Workspace status"
+url = "https://www.google.com/appsstatus/dashboard/en/feed.atom"
+kind = "status"
+dep = "gcp"
+
+[[feeds]]
+name = "Cloudflare status"
+url = "https://www.cloudflarestatus.com/history.rss"
+kind = "status"
+dep = "cloudflare"
+
+[[feeds]]
+name = "Akamai status"
+url = "https://www.akamaistatus.com/history.rss"
+kind = "status"
+dep = "akamai"
+
+[[feeds]]
+name = "Fastly status"
+url = "https://www.fastlystatus.com/rss/"
+kind = "status"
+dep = "fastly"
+
+[[feeds]]
+name = "Okta status"
+url = "https://feeds.feedburner.com/OktaTrustRSS"
+kind = "status"
+dep = "okta"
+
+[[feeds]]
+name = "Zscaler status"
+url = "https://trust.zscaler.com/rss-feed"
+kind = "status"
+dep = "zscaler"
+
+[[feeds]]
+name = "GitHub status"
+url = "https://www.githubstatus.com/history.rss"
+kind = "status"
+dep = "github"
+
+[[feeds]]
+name = "Jira status"
+url = "https://jira-software.status.atlassian.com/history.rss"
+kind = "status"
+dep = "atlassian"
+
+[[feeds]]
+name = "Confluence status"
+url = "https://confluence.status.atlassian.com/history.rss"
+kind = "status"
+dep = "atlassian"
+
+[[feeds]]
+name = "Slack status"
+url = "https://status.slack.com/feed/rss"
+kind = "status"
+dep = "slack"
+
+[[feeds]]
+name = "Zoom status"
+url = "https://status.zoom.us/history.rss"
+kind = "status"
+dep = "zoom"
+
+[[feeds]]
+name = "Webex status"
+url = "https://status.webex.com/history.rss"
+kind = "status"
+dep = "webex"
+
+[[feeds]]
+name = "GOV.UK One Login status"
+url = "https://status.account.gov.uk/history.rss"
+kind = "status"
+dep = "onelogin"
+public = true
+
+[[feeds]]
+name = "GOV.UK Notify status"
+url = "https://status.notifications.service.gov.uk/history.rss"
+kind = "status"
+dep = "notify"
+public = true
+
+[[feeds]]
+name = "GOV.UK Pay status"
+url = "https://payments.statuspage.io/history.rss"
+kind = "status"
+dep = "govukpay"
+public = true
+
+# ---------- GOV.UK service availability pages ----------
+# GOV.UK pages where a department posts service issues as change notes
+# ("We are currently experiencing some technical difficulties", "Issue resolved").
+# Each new change note is treated like a status page update.
+
+[[govuk_pages]]
+name = "HMRC service availability"
+dep = "hmrc"
+paths = [
+    "guidance/find-out-which-hmrc-services-are-experiencing-issues",
+    "government/collections/hmrc-service-availability-and-issues",
+]
+
+# ---------- Early warning ----------
+
+[social]
+hacker_news_queries = ["outage", "down", "zero-day", "breach", "ransomware"]
+bluesky_queries = ["outage", "\"is down\"", "\"down for anyone\""]
+mastodon_tags = [
+    { host = "mastodon.social", tag = "outage" },
+    { host = "mastodon.social", tag = "sysadmin" },
+]
+# Only checked when REDDIT_CLIENT_ID and REDDIT_CLIENT_SECRET are set.
+subreddits = ["netsec", "cybersecurity", "blueteamsec", "sysadmin"]
+
+# ---------- Service checks ----------
+# Anything other than a timeout, connection error or 5xx counts as up.
+# uk = true: a problem counts as UK-affecting. public = true: UK public sector service.
+
+[[probes]]
+name = "Microsoft sign-in"
+url = "https://login.microsoftonline.com/common/v2.0/.well-known/openid-configuration"
+dep = "m365"
+
+[[probes]]
+name = "Outlook on the web"
+url = "https://outlook.office.com/"
+dep = "m365"
+
+[[probes]]
+name = "Microsoft Teams"
+url = "https://teams.microsoft.com/"
+dep = "m365"
+
+[[probes]]
+name = "Azure Resource Manager"
+url = "https://management.azure.com/metadata/endpoints?api-version=2022-09-01"
+dep = "azure"
+
+[[probes]]
+name = "AWS London (S3 eu-west-2)"
+url = "https://s3.eu-west-2.amazonaws.com/"
+dep = "aws"
+uk = true
+
+[[probes]]
+name = "Cloudflare"
+url = "https://www.cloudflare.com/cdn-cgi/trace"
+dep = "cloudflare"
+
+[[probes]]
+name = "Google sign-in"
+url = "https://accounts.google.com/"
+dep = "gcp"
+
+[[probes]]
+name = "Okta"
+url = "https://login.okta.com/"
+dep = "okta"
+
+[[probes]]
+name = "Cloudflare DNS"
+url = "https://cloudflare-dns.com/dns-query?name=gov.uk&type=A"
+dep = "dns"
+
+[[probes]]
+name = "Google DNS"
+url = "https://dns.google/resolve?name=gov.uk&type=A"
+dep = "dns"
+
+[[probes]]
+name = "GOV.UK"
+url = "https://www.gov.uk/"
+dep = "govuk"
+uk = true
+public = true
+
+[[probes]]
+name = "GOV.UK One Login"
+url = "https://signin.account.gov.uk/"
+dep = "onelogin"
+uk = true
+public = true
+
+[[probes]]
+name = "GOV.UK Notify"
+url = "https://www.notifications.service.gov.uk/"
+dep = "notify"
+uk = true
+public = true
+
+[[probes]]
+name = "GOV.UK Pay"
+url = "https://www.payments.service.gov.uk/"
+dep = "govukpay"
+uk = true
+public = true
+
+[[probes]]
+name = "NHS website"
+url = "https://www.nhs.uk/"
+dep = "nhs"
+uk = true
+public = true
+
+[[probes]]
+name = "NHS login"
+url = "https://auth.login.nhs.uk/"
+dep = "nhs"
+uk = true
+public = true
+
+[[probes]]
+name = "HMRC online services"
+url = "https://www.tax.service.gov.uk/"
+dep = "hmrc"
+uk = true
+public = true
+
+[[probes]]
+name = "Universal Credit"
+url = "https://www.universal-credit.service.gov.uk/"
+dep = "dwp"
+uk = true
+public = true
+
+[[probes]]
+name = "DVLA vehicle tax"
+url = "https://www.vehicletax.service.gov.uk/"
+dep = "dvla"
+uk = true
+public = true

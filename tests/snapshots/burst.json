@@ -1,0 +1,145 @@
+[
+ {
+  "topic": "t",
+  "title": "Hospital declares critical incident after IT outage",
+  "message": "Source: Manchester Evening News",
+  "priority": 5,
+  "tags": [
+   "rotating_light",
+   "classical_building"
+  ],
+  "click": "https://news.google.com/g10",
+  "actions": [
+   {
+    "action": "view",
+    "label": "Open story",
+    "url": "https://news.google.com/g10"
+   }
+  ]
+ },
+ {
+  "topic": "t",
+  "title": "NHS Grampian declares major incident after cyber attack disrupts appointments",
+  "message": "Source: The Herald",
+  "priority": 5,
+  "tags": [
+   "rotating_light",
+   "classical_building"
+  ],
+  "click": "https://news.google.com/g6",
+  "actions": [
+   {
+    "action": "view",
+    "label": "Open story",
+    "url": "https://news.google.com/g6"
+   }
+  ]
+ },
+ {
+  "topic": "t",
+  "title": "The DWP service STILL offline after November cyber attack with no return date for…",
+  "message": "The DWP service STILL offline after November cyber attack with no return date for claimants\n\nSource: Birmingham Live",
+  "priority": 5,
+  "tags": [
+   "rotating_light",
+   "classical_building"
+  ],
+  "click": "https://news.google.com/g1",
+  "actions": [
+   {
+    "action": "view",
+    "label": "Open story",
+    "url": "https://news.google.com/g1"
+   }
+  ]
+ },
+ {
+  "topic": "t",
+  "title": "Leeds City Council hit by cyber attack, online services down",
+  "message": "Source: BBC News",
+  "priority": 5,
+  "tags": [
+   "rotating_light",
+   "classical_building"
+  ],
+  "click": "https://news.google.com/g4",
+  "actions": [
+   {
+    "action": "view",
+    "label": "Open story",
+    "url": "https://news.google.com/g4"
+   }
+  ]
+ },
+ {
+  "topic": "t",
+  "title": "Kent school trust closes schools after ransomware attack",
+  "message": "Source: Kent Online",
+  "priority": 5,
+  "tags": [
+   "rotating_light",
+   "classical_building"
+  ],
+  "click": "https://news.google.com/g5",
+  "actions": [
+   {
+    "action": "view",
+    "label": "Open story",
+    "url": "https://news.google.com/g5"
+   }
+  ]
+ },
+ {
+  "topic": "t",
+  "title": "4 more urgent items",
+  "message": "1. Glasgow City Council cyber attack: parking and council tax payments offline\n   Glasgow Times\n2. Police 999 system outage in Devon and Cornwall, public told to use 101\n   Devon Live\n3. Cardiff University investigating cyber attack on student systems\n   WalesOnline\n4. Critical Fortinet flaw lets attackers bypass authentication CVE-2026-1003\n   BleepingComputer",
+  "priority": 4,
+  "tags": [
+   "rotating_light"
+  ],
+  "click": "https://news.google.com/g7",
+  "actions": [
+   {
+    "action": "view",
+    "label": "Open 1",
+    "url": "https://news.google.com/g7"
+   },
+   {
+    "action": "view",
+    "label": "Open 2",
+    "url": "https://news.google.com/g11"
+   },
+   {
+    "action": "view",
+    "label": "Open 3",
+    "url": "https://news.google.com/g8"
+   }
+  ]
+ },
+ {
+  "topic": "t",
+  "title": "Morning digest: 12 items, 1 UK public sector incident",
+  "message": "UK PUBLIC SECTOR: INCIDENTS\n1. Sheffield council data breach exposes residents' details\n   The Star\n\nUK PUBLIC SECTOR: OTHER NEWS\n2. What has been hit by a cyber attack? From Welsh police to major UK airports\n   Sky News\n3. Full cost of University of Nottingham cyber attack investigation revealed\n   Nottingham Post\n4. West Midlands Police target Akira ransomware gang behind £296m scam\n   Birmingham Live\n5. Police and crime agency deal blow to ransomware network that targeted UK businesses\n   Police Oracle\n\nVULNERABILITIES\n6. Critical Ivanti flaw lets attackers bypass authentication CVE-2026-1000\n   BleepingComputer\n7. Critical Citrix flaw lets attackers bypass authentication CVE-2026-1001\n   BleepingComputer\n8. Critical SonicWall flaw lets attackers bypass authentication CVE-2026-1002\n   BleepingComputer\n9. Critical Zyxel flaw lets attackers bypass authentication CVE-2026-1004\n   BleepingComputer\n10. Critical Atlassian flaw lets attackers bypass authentication CVE-2026-1005\n   BleepingComputer\n11. Critical Jenkins flaw lets attackers bypass authentication CVE-2026-1006\n   BleepingComputer\n12. Critical Grafana flaw lets attackers bypass authentication CVE-2026-1007\n   BleepingComputer\n\n2 runs · 24 items checked · 9 urgent alerts · all sources OK",
+  "priority": 3,
+  "tags": [
+   "newspaper"
+  ],
+  "actions": [
+   {
+    "action": "view",
+    "label": "Open 1",
+    "url": "https://news.google.com/g14"
+   },
+   {
+    "action": "view",
+    "label": "Open 2",
+    "url": "https://news.google.com/g2"
+   },
+   {
+    "action": "view",
+    "label": "Open 3",
+    "url": "https://news.google.com/g3"
+   }
+  ]
+ }
+]

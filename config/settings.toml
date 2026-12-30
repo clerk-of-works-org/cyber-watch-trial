@@ -1,0 +1,42 @@
+# Settings you are most likely to change. Edit this file in GitHub (pencil icon) and commit:
+# the next run picks it up. Secrets never go here: they are GitHub Actions secrets.
+
+[alerts]
+# Vendors and products you depend on. Matching stories score higher.
+watchlist = ["microsoft", "fortinet", "cisco", "ivanti", "citrix", "palo alto"]
+
+# Phrases you never want alerts or digest lines for (case-insensitive, matched in headlines).
+mute = []
+
+# Separate urgent alerts per run. Any more arrive together as one combined alert.
+max_alerts = 5
+
+# Most items listed in the morning digest. The rest are counted, then dropped.
+digest_max = 15
+
+# Local hour after which the morning digest is sent.
+digest_hour = 7
+timezone = "Europe/London"
+
+[thresholds]
+# Scores needed for the digest (UK-linked and other stories) and for an urgent alert.
+min_score = 4
+global_min = 6
+urgent_min = 9
+# Lower urgent thresholds for UK public sector stories and UK-affecting outages.
+pub_urgent = 7
+uk_outage_urgent = 6
+
+# Early warnings: first-hand reports about one provider within an hour.
+social_min = 3
+social_urgent = 5
+
+# A service check slower than this (seconds), twice running, counts as slow.
+slow_seconds = 5.0
+
+# Items last updated longer ago than this (hours) are ignored.
+max_age_hours = 48
+
+# Escalation notice once an alerted story has at least this many sources,
+# and at least two more than when it alerted.
+escalate_sources = 4

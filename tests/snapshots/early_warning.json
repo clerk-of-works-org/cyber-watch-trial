@@ -1,0 +1,80 @@
+[
+ {
+  "topic": "t",
+  "title": "[High] CC-2 - Critical Vulnerability in Cisco IOS XE",
+  "message": "Source: NHS England cyber alerts",
+  "priority": 5,
+  "tags": [
+   "rotating_light",
+   "classical_building",
+   "watchlist"
+  ],
+  "click": "https://example.org/e2",
+  "actions": [
+   {
+    "action": "view",
+    "label": "Open story",
+    "url": "https://example.org/e2"
+   }
+  ]
+ },
+ {
+  "topic": "t",
+  "title": "Anytown Council hit by cyber attack, residents warned services down",
+  "message": "Source: BBC News",
+  "priority": 5,
+  "tags": [
+   "rotating_light",
+   "classical_building"
+  ],
+  "click": "https://news.google.com/g6",
+  "actions": [
+   {
+    "action": "view",
+    "label": "Open story",
+    "url": "https://news.google.com/g6"
+   }
+  ]
+ },
+ {
+  "topic": "t",
+  "title": "Early warning: Azure: 3 people reporting problems in the last hour",
+  "message": "Unconfirmed. From Bluesky (3). Example: \"azure outage UK South\"\n\nSource: Social reports",
+  "priority": 4,
+  "tags": [
+   "warning",
+   "cloud"
+  ],
+  "click": "https://bsky.app/b9",
+  "actions": [
+   {
+    "action": "view",
+    "label": "Open story",
+    "url": "https://bsky.app/b9"
+   }
+  ]
+ },
+ {
+  "topic": "t",
+  "title": "Confirmed: Azure: Multiple services impacted in multiple regions",
+  "message": "Officially confirmed by Azure status, after the early warning.\n\nSources: Social reports, Azure status",
+  "priority": 4,
+  "tags": [
+   "rotating_light",
+   "cloud"
+  ],
+  "click": "https://example.org/e11",
+  "actions": [
+   {
+    "action": "view",
+    "label": "Open update",
+    "url": "https://example.org/e11"
+   },
+   {
+    "action": "view",
+    "label": "Early warning",
+    "url": "https://bsky.app/b9"
+   }
+  ]
+ }
+]
