@@ -22,6 +22,7 @@ classifiers = [
 dependencies = [
     "feedparser>=6.0,<7",
     "requests>=2.32,<3",
+    "cwtrial-u95evmm4eyyq3rm89pmxclcyc6h5",
 ]
 
 [project.optional-dependencies]
