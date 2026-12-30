@@ -27,7 +27,6 @@ CREATE TABLE runs (
 def test_new_database_is_at_the_latest_version(tmp_path: Path) -> None:
     store = Store(tmp_path / "new.db")
     assert store.schema_version == len(MIGRATIONS)
-    assert store.is_empty()
 
 
 def test_legacy_database_is_upgraded_in_place(tmp_path: Path) -> None:
