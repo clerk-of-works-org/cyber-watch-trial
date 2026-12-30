@@ -1,0 +1,57 @@
+# Clerk of Works configuration.
+# Defaults are documented at https://clerk-of-works-org.github.io/clerk-of-works/reference/configuration/.
+# Only override what you need.
+# Red lines (secrets, forbidden-files, protected-paths, hook-bypass) cannot be switched off.
+
+[limits]
+change_warn_lines = 400   # review effectiveness drops beyond 200 to 400 lines
+change_block_lines = 800
+change_count = "source"   # test files ([paths] tests) are not counted; "all" counts them
+
+[context]
+window_tokens = 200000    # set to your model's context window
+advisory = 0.50
+warning = 0.70
+stop = 0.85
+
+[paths]
+# Path lists add to the built-in ones; "!pattern" removes a default (not for red lines).
+# Changes here force extra care and human review.
+high_risk = []            # e.g. ["src/auth/**", "src/payments/**"]
+
+[checks]
+# "block", "warn" or "off"
+change-size = "warn"
+test-weakening = "warn"
+todo-without-ticket = "warn"
+debug-statements = "warn"
+agents-md-size = "warn"
+# In CI, warnings fail pull requests too, for the lines a change adds. Local commits
+# stay gentle. Set to "block" if your team wants only blocking findings to fail.
+ci_fail_on = "warn"
+
+[team]
+# Before each push: conflicts with teammates' branches, then "ci": the branch judged
+# as CI judges it, at ci_fail_on, so a push fails on what CI would fail. Set the
+# coverage command to add the coverage gate (one test run per push). Add
+# "merge-check" to also run the tests on the branch merged onto main.
+pre_push = ["conflicts", "shared-core", "ci"]
+# base = "main"
+
+# --- Optional settings: uncomment what you need. ---
+# Standards packs must be listed at the very top of this file, before any [section]:
+#   packs = ["uk-public-sector"]
+
+# [coverage]
+# command = "coverage run -m pytest && coverage xml"   # how to produce the report
+# warn_below = 75           # % of changed lines the tests run (Google: 75 commendable)
+# block_below = 60          # (Google: 60 acceptable)
+
+# [provenance]
+# require_checked = "warn"  # report commits made without the clerk's git hooks
+# platform_committers = ["noreply@github.com"]   # web commits: named in a note, not reported
+
+# [deps]
+# pypi_url = "https://artifactory.example.gov.uk/api/pypi/pypi"   # your package mirror
+# npm_url = "https://artifactory.example.gov.uk/api/npm/npm"
+# known = ["acme-*", "@acme/*"]   # private packages, which `clerk deps` never looks up

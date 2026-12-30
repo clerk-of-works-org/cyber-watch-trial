@@ -11,3 +11,5 @@ Follow [CONTRIBUTING.md](CONTRIBUTING.md) for every change, however small. In sh
 - Update `CHANGELOG.md` and, where behaviour changes, `README.md`.
 - UK English, plain words, no em dashes in user-facing text.
 - The owner manages this from a phone: keep setup steps doable in the GitHub website.
+
+@AGENTS.md

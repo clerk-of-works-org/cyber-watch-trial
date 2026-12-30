@@ -194,6 +194,20 @@ The scenario tests in [`tests/test_scenarios.py`](tests/test_scenarios.py) repla
 
 See [CONTRIBUTING.md](CONTRIBUTING.md) for the standards changes are held to.
 
+### Clerk of Works
+
+[Clerk of Works](https://clerk-of-works-org.github.io/clerk-of-works/) checks changes for mistakes that AI agents often make, such as leaked keys or weakened tests. It runs while Claude Code works, at each commit and push made in a set-up clone, and in the `clerk` workflow on every pull request.
+
+Git does not share hooks, so run this once in each new clone, including each new cloud session:
+
+```sh
+pip install clerk-of-works==0.11.0
+clerk init
+clerk doctor
+```
+
+Without it, commits are not checked locally, but the pull request still is. A failing check only stops a merge once the `clerk` check is required on `main`. Its settings are in `.clerk/config.toml`, which only a person changes.
+
 ## Limitations
 
 - Service checks run from GitHub's US servers, so a UK-only problem may not show.

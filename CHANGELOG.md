@@ -2,6 +2,11 @@
 
 All notable changes are recorded here. The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/), and the project uses [semantic versioning](https://semver.org/).
 
+## [Unreleased]
+
+### Added
+- **Clerk of Works 0.11.0** checks changes made by AI agents and people: in Claude Code as it works, in git hooks, and on every pull request in a new `clerk` workflow.
+
 ## [4.0.0] - 2026-12-14
 
 ### Added
