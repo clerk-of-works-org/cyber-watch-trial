@@ -23,6 +23,7 @@ STOP = frozenset(
     """.split()
 )
 
+# Sizes used when looking for a paragraph that a feed has repeated.
 _REPEAT_WINDOW = 40
 _REPEAT_SCAN = 400
 
