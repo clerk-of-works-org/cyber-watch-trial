@@ -1,0 +1,3 @@
+"""Access keys."""
+
+AWS_ACCESS_KEY_ID = "AKIAA3G6ZI67TLKMROVR"
